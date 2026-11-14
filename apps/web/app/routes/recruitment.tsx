@@ -59,44 +59,18 @@ export default function Recruitment() {
       </header>
 
       <TeamExplorer />
+
       <section className="process-section">
         <div>
-          <p className="eyebrow">CHUẨN BỊ CHO BƯỚC TIẾP THEO</p>
+          <p className="eyebrow">BẠN CÓ THỂ THẮC MẮC</p>
           <h2>
-            Theo dõi thông tin
-            <br />
-            tham gia
+            Câu hỏi thường gặp
           </h2>
-          <p>
-            Quy trình tuyển chính thức sẽ được cập nhật sau. Trong lúc chờ, bạn
-            có thể:
+          <p className="team-introduction">
+            Chúng tôi đã tổng hợp một số câu hỏi thường gặp về việc tuyển thành viên
+            tại SACUTE. Nếu bạn có thắc mắc khác, vui lòng liên hệ với chúng tôi.
           </p>
         </div>
-        <ProcessSteps
-          steps={[
-            {
-              title: 'Tìm hiểu về SACUTE',
-              description:
-                'Khám phá thông tin và hoạt động được công bố trên website.',
-            },
-            {
-              title: 'Theo dõi thông báo mới',
-              description:
-                'Kiểm tra trang tuyển thành viên để biết khi có thông tin được xác nhận.',
-            },
-            {
-              title: 'Đọc hướng dẫn khi được công bố',
-              description:
-                'Xem kỹ điều kiện và kênh đăng ký chính thức trước khi tham gia.',
-            },
-          ]}
-        />
-      </section>
-      <section className="faq-section">
-        <SectionHeading
-          eyebrow="BẠN CÓ THỂ THẮC MẮC"
-          title="Câu hỏi thường gặp"
-        />
         <div className="faq-list">
           {faq.map(([question, answer]) => (
             <details key={question}>
@@ -107,14 +81,14 @@ export default function Recruitment() {
               <p>{answer}</p>
             </details>
           ))}
+          <div className="recruitment-contact">
+            <p>Bạn muốn tìm hiểu thêm?</p>
+            <Link className="text-link" to="/contact">
+              Xem thông tin liên hệ <ArrowUpRight size={17} aria-hidden="true" />
+            </Link>
+          </div>
         </div>
       </section>
-      <div className="recruitment-contact">
-        <p>Còn điều bạn muốn tìm hiểu?</p>
-        <Link className="text-link" to="/contact">
-          Xem thông tin liên hệ <ArrowUpRight size={17} aria-hidden="true" />
-        </Link>
-      </div>
     </div>
   );
 }
