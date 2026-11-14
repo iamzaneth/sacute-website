@@ -264,7 +264,7 @@
 .team-introduction {
   color: var(--muted);
   font-size: var(--text-small);
-  max-width: 660px;
+  text-wrap: pretty;
   margin-top: -6px;
   line-height: 1.9;
 }
